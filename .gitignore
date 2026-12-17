@@ -1,3 +1,7 @@
 __pycache__/
 .env
 results/
+.venv/
+.DS_Store
+.ipynb_checkpoints/
+*.py[cod]
