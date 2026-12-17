@@ -19,9 +19,6 @@ dataset = load_dataset("parquet", data_files = data_files)
 
 print("Finished loading")
 
-# You can filter for a given task, if needed
-
-
 
 def motif_finder(sequence_array):
     motif_sum = 0
