@@ -1,0 +1,32 @@
+{
+  "exported_at_utc": "2026-12-21T17:54:26.712289+00:00",
+  "source_run": "results/ntv2_head_resumed_20261221_131604_798459",
+  "checkpoints": {
+    "best.pt": {
+      "global_steps": 7271,
+      "bytes": 23075,
+      "loads_with_weights_only": true,
+      "export_roundtrip_equal": true,
+      "head_and_optimizer_match_original": true,
+      "validation_metrics_match_history": true
+    },
+    "last.pt": {
+      "global_steps": 10000,
+      "bytes": 23395,
+      "loads_with_weights_only": true,
+      "export_roundtrip_equal": true,
+      "head_and_optimizer_match_original": true,
+      "validation_metrics_match_history": true
+    }
+  },
+  "metadata_changes": "Absolute project paths replaced by repository-relative paths in exported copies.",
+  "validation_inference_repeated_during_export": false,
+  "source_sha256_at_export": {
+    "scripts/train.py": "2b288c9d9eb6d570048372013b4d2d299148f30e1ef0ded316949fbc50664ad0",
+    "scripts/resume_head_training.py": "71f077629c46d4bee8c748ddcb70eb4588a6b83649255f3ae0457e7a514337bd",
+    "src/model.py": "820c0a5cc391001b38750665f531fc15f859bdcdacc577d592adf90e7606a4de",
+    "src/data.py": "6098c0297eb297f662c8c8eed51c7ff1cc34281c73d858459f76594ff44336ab",
+    "scripts/audit_dataset.py": "540b1da26134402b2e63331e6d834bc8a6dbc51ecd342211a65b165209963e9a"
+  },
+  "source_note": "These hashes identify code present at report export; they do not establish the exact source used when the original training began."
+}

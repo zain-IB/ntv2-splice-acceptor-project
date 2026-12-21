@@ -16,10 +16,22 @@ tokenizer = AutoTokenizer.from_pretrained(
 )
 model = AutoModelForMaskedLM.from_pretrained("InstaDeepAI/nucleotide-transformer-v2-250m-multi-species", trust_remote_code=True)
 
-device = 'cuda' if torch.cuda.is_available() else 'cpu'
+if torch.cuda.is_available():
+    device = "cuda"       # NVIDIA GPU
+elif torch.backends.mps.is_available():
+    device = "mps"        # Apple GPU
+else:
+    device = "cpu"
+
+print(f"Using device: {device}")
 
 
 splice_dataset = SpliceDataset(train_dataset)
+
+#splice_dataset = SpliceDataset(
+#    train_dataset.select(range(32)))
+
+#validation_splice_dataset = SpliceDataset(validation_dataset.select(range(16)))
 
 
 loader = DataLoader(

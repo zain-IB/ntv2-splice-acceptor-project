@@ -1,0 +1,23 @@
+{
+  "run_id": "ntv2_head_resumed_20261221_131604_798459",
+  "training_status": "completed",
+  "selection_metric": "validation_loss",
+  "selection_mode": "min",
+  "resumed_from_step": 7271,
+  "additional_processed_batches": 2729,
+  "best_checkpoint": {
+    "file": "best.pt",
+    "global_steps": 7271,
+    "loss": 0.44410022541328714,
+    "accuracy": 0.7908496732026143,
+    "n_examples": 918
+  },
+  "final_checkpoint": {
+    "file": "last.pt",
+    "global_steps": 10000,
+    "loss": 0.4638843714606528,
+    "accuracy": 0.7843137254901961,
+    "n_examples": 918
+  },
+  "held_out_test_evaluated": false
+}
