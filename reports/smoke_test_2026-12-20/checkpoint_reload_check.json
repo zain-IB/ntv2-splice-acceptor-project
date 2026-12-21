@@ -1,0 +1,44 @@
+{
+  "saved_step": 5,
+  "selection": "first_n_rows_of_chr19_validation_split",
+  "device": "cpu",
+  "precision": "float32",
+  "expected": {
+    "loss": 0.9204977452754974,
+    "accuracy": 0.1875,
+    "n_examples": 16
+  },
+  "reloaded": {
+    "loss": 0.9204977452754974,
+    "accuracy": 0.1875,
+    "n_examples": 16
+  },
+  "loss_absolute_difference": 0.0,
+  "checks": {
+    "loss_matches": true,
+    "accuracy_matches": true,
+    "example_count_matches": true
+  },
+  "passed": true,
+  "checkpoint": "best.pt",
+  "run_id": "ntv2_head_20261220_111059_793215",
+  "validation_source": "Cached splice_sites_acceptors training split; chr19 held out for validation.",
+  "validation_names": [
+    "chr19:36315227-36315827|1",
+    "chr19:54180832-54181432|1",
+    "chr19:50315790-50316390|1",
+    "chr19:36572091-36572691|1",
+    "chr19:58339000-58339600|0",
+    "chr19:57798935-57799535|1",
+    "chr19:48720696-48721296|1",
+    "chr19:40441785-40442385|1",
+    "chr19:34933324-34933924|1",
+    "chr19:37230108-37230708|1",
+    "chr19:44336417-44337017|1",
+    "chr19:2421553-2422153|1",
+    "chr19:15282000-15282600|0",
+    "chr19:28726036-28726636|1",
+    "chr19:32306000-32306600|0",
+    "chr19:3053286-3053886|1"
+  ]
+}

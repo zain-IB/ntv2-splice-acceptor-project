@@ -1,0 +1,2 @@
+training_pass,global_steps,batches_this_pass,val_loss,val_accuracy,val_n_examples,new_best
+1,5,5,0.9204977452754974,0.1875,16,True
